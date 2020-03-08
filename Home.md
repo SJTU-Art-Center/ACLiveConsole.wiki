@@ -9,7 +9,7 @@
 
 根据《直播教程》（在本软件中的教程选项卡中查看），目前的设备接入方式大致如下图所示：
 
-![0110 基本设备接入](https://raw.githubusercontent.com/wiki/LogCreative/ACLiveConsole/images/0110.png)
+![0110 基本设备接入](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0110.png)
 
 从 `导播台` 输出 HDMI 信号连接到 `采集卡` 的 HDMI IN 端，再通过 micro-USB 端口输出采集信号源至连上网的 `直播电脑` 。连网这一步需要使用百米网线，对于已知的地方可以采用《直播教程》给出的网口设置联网，对于新的地方，需要向网络信息中心申请网口进行使用。使用 WIFI 路由器需要自行部署。
 
@@ -19,7 +19,7 @@
 
 打开 `AC Live Console` ，输入密码后，进入 `配置` 选项卡，然后从推流平台处选择一个平台，在右端输入相应信息：
 
-![0211 +1流](https://raw.githubusercontent.com/wiki/LogCreative/ACLiveConsole/images/0211.gif)
+![0211 +1流](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0211.gif)
 
 |类型|说明|示例|
 |----|----|----|
@@ -31,5 +31,5 @@
 
 点击 `+1流` 就可以添加平台，这样对所有平台录入完成后点击`转换`，之后再点击`写入`即可。
 
-![0212 转换并写入](https://raw.githubusercontent.com/wiki/LogCreative/ACLiveConsole/images/0212.gif)
+![0212 转换并写入](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0212.gif)
 
