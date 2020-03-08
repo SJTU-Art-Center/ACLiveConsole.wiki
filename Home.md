@@ -27,9 +27,48 @@
 |推流密钥|直播平台提供的 rtmp 密钥|`?streamname=live_000&key=000`|
 |推流代码|由前二者产生的 push 代码|（自动生成或手动定义）|
 |流名称|自己给这个流起个名|`我的B站`|
-|播流地址|该流的播放地址（可不填）|`https://XXXXXXXX.m3u8`|
+|<s>播流地址</s>|该流的播放地址（可不填）|`https://XXXXXXXX.m3u8`|
 
 点击 `+1流` 就可以添加平台，这样对所有平台录入完成后点击`转换`，之后再点击`写入`即可。
 
 ![0212 转换并写入](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0212.gif)
 
+## `0310` 测试连接
+
+进入`测试`选项卡，点击`开始测试`。如果没有报错，就说明一切正常。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0311.gif)
+
+## `0410` OBS与推流
+
+打开`OBS`，场景设置见《直播教程》，其中对于推流地址需要更改为：`rtmp://127.0.0.1:1935/live`。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0411.png)
+
+然后进入`AC Live Console`的`推流`选项卡，点击`开始推流`。点击`启动监视`，然后通过点击其中一个箭头按钮选择监视器，在`监视源`中选择`本地推流`，如果图像完整流畅，就说明服务器正在工作，这时候可以查看相关推流平台的直播地址，如果一切正常，推流就完全正常。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0412.gif)
+
+## `0510` 关闭直播
+
+当你需要关闭直播时，先点击`AC Live Console`的`关闭推流`按钮，然后在`OBS`里点击`停止推流`。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0511.gif)
+
+## `0520` 定时关闭直播
+
+如果当时不方便关闭直播的话，可以在`推流`选项卡的时钟Clock按钮下面输入分钟数，点击`时钟`按钮就可以让推流直播在这些分钟后自动结束。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0521.gif)
+
+## `0530` 取消定时关闭直播
+
+设置完`0520`定时关闭后，如果想要取消定时关闭直播，就再次点击`时钟`按钮以取消定时关闭直播。
+
+![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0531.gif)
+
+----
+
+如果出现了其他情况，请点击右侧➡的其他页面进一步了解。
+
+Copyright © 2019 - 2020 Art Center, All Rights Reserved under `GNU General Public License v3.0`.
