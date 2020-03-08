@@ -1,5 +1,5 @@
 # AC Live Console 快速入门手册
-![](https://raw.githubusercontent.com/wiki/LogCreative/ACLiveConsole/images/ACLiveConsoleLogo.png)
+![](http://b398.photo.store.qq.com/psb?/d6de90af-8926-4d96-86b7-ebb2010a716a/ellcuI5XtwnjQYwF5bDGS4sOprRv749o*daw60Wh2xs!/b/dI4BAAAAAAAA&bo=DwOMAQAAAAARB7E!&rf=viewer_4)
 
 欢迎使用 AC Live Console! 这篇软件入门将阐述该软件的基本工作流程。
 
