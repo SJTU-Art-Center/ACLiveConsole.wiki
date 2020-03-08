@@ -43,8 +43,6 @@
 
 打开`OBS`，场景设置见《直播教程》，其中对于推流地址需要更改为：`rtmp://127.0.0.1:1935/live`。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0411.png)
-
 然后进入`AC Live Console`的`推流`选项卡，点击`开始推流`。点击`启动监视`，然后通过点击其中一个箭头按钮选择监视器，在`监视源`中选择`本地推流`，如果图像完整流畅，就说明服务器正在工作，这时候可以查看相关推流平台的直播地址，如果一切正常，推流就完全正常。
 
 ![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0412.gif)
