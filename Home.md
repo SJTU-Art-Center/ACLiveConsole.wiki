@@ -9,7 +9,7 @@
 
 根据《直播教程》（在本软件中的教程选项卡中查看），目前的设备接入方式大致如下图所示：
 
-![0110 基本设备接入](https://raw.githubusercontent.com/wiki/LogCreative/ACLiveConsole/images/0110.png)
+![0110 基本设备接入](http://b398.photo.store.qq.com/psb?/d6de90af-8926-4d96-86b7-ebb2010a716a/ellcuI5XtwnjQYwF5bDGS4sOprRv749o*daw60Wh2xs!/b/dI4BAAAAAAAA&bo=DwOMAQAAAAARB7E!&rf=viewer_4)
 
 从 `导播台` 输出 HDMI 信号连接到 `采集卡` 的 HDMI IN 端，再通过 micro-USB 端口输出采集信号源至连上网的 `直播电脑` 。连网这一步需要使用百米网线，对于已知的地方可以采用《直播教程》给出的网口设置联网，对于新的地方，需要向网络信息中心申请网口进行使用。使用 WIFI 路由器需要自行部署。
 
