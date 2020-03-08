@@ -3,6 +3,11 @@
 
 欢迎使用 AC Live Console! 这篇软件入门将阐述该软件的基本工作流程。
 
+## 如何获取发布版
+前往 https://github.com/LogCreative/ACLiveConsole/releases 获得最新的发布版本。
+
+> 如果 GitHub 下载太慢，可以使用百度网盘的链接下载。
+
 -------
 ## `0000` 概述
 
