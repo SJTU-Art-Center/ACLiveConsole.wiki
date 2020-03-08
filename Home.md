@@ -1,3 +1,4 @@
-欢迎进入 AC Live Console wiki！
+# AC Live Console 快速入门手册
 
-点击侧栏的相关章节查看相关内容➡
+欢迎使用 AC Live Console! 这篇软件入门将阐述该软件的基本工作流程。
+
