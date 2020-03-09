@@ -1,5 +1,5 @@
 # AC Live Console 快速入门手册
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/ACLiveConsoleLogo.png)
+![](images/ACLiveConsoleLogo.png)
 
 欢迎使用 AC Live Console! 这篇软件入门将阐述该软件的基本工作流程。
 
@@ -21,7 +21,7 @@
 
 根据《直播教程》（在本软件中的教程选项卡中查看），目前的设备接入方式大致如下图所示：
 
-![0110 基本设备接入](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0110.png)
+![0110 基本设备接入](images/0110.png)
 
 从 `导播台` 输出 HDMI 信号连接到 `采集卡` 的 HDMI IN 端，再通过 micro-USB 端口输出采集信号源至连上网的 `直播电脑` 。连网这一步需要使用百米网线，对于已知的地方可以采用《直播教程》给出的网口设置联网，对于新的地方，需要向网络信息中心申请网口进行使用。使用 WIFI 路由器需要自行部署。
 
@@ -31,7 +31,7 @@
 
 打开 `AC Live Console` ，输入密码后，进入 `配置` 选项卡，然后从推流平台处选择一个平台，在右端输入相应信息：
 
-![0211 +1流](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0211.gif)
+![0211 +1流](images/0211.gif)
 
 |类型|说明|示例|
 |----|----|----|
@@ -43,13 +43,13 @@
 
 点击 `+1流` 就可以添加平台，这样对所有平台录入完成后点击`转换`，之后再点击`写入`即可。
 
-![0212 转换并写入](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0212.gif)
+![0212 转换并写入](images/0212.gif)
 
 ## `0310` 测试连接
 
 进入`测试`选项卡，点击`开始测试`。如果没有报错，就说明一切正常。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0311.gif)
+![](images/0311.gif)
 
 ## `0410` OBS与推流
 
@@ -57,25 +57,25 @@
 
 然后进入`AC Live Console`的`推流`选项卡，点击`开始推流`。点击`启动监视`，然后通过点击其中一个箭头按钮选择监视器，在`监视源`中选择`本地推流`，如果图像完整流畅，就说明服务器正在工作，这时候可以查看相关推流平台的直播地址，如果一切正常，推流就完全正常。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0412.gif)
+![](images/0412.gif)
 
 ## `0510` 关闭直播
 
 当你需要关闭直播时，先点击`AC Live Console`的`关闭推流`按钮，然后在`OBS`里点击`停止推流`。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0511.gif)
+![](images/0511.gif)
 
 ## `0520` 定时关闭直播
 
 如果当时不方便关闭直播的话，可以在`推流`选项卡的时钟Clock按钮下面输入分钟数，点击`时钟`按钮就可以让推流直播在这些分钟后自动结束。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0521.gif)
+![](images/0521.gif)
 
 ## `0530` 取消定时关闭直播
 
 设置完`0520`定时关闭后，如果想要取消定时关闭直播，就再次点击`时钟`按钮以取消定时关闭直播。
 
-![](https://github.com/LogCreative/ACLiveConsole/blob/master/.github/workflows/wikipic/0531.gif)
+![](images/0531.gif)
 
 ----
 
