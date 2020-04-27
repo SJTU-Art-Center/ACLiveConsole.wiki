@@ -19,6 +19,26 @@
 
 >请在直播开始前一天（甚至更早）开始准备。
 
+弹幕电脑的流程大致分为
+
+```
+0765设备接入-->0710获取直播间地址-->0750设置弹幕样式-->测试设备（色键效果）
+```
+
+本部分详情请见 [06 07 监视器 弹幕](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95)。
+
+> 请向舞美商确认相关设备的功能情况：有无色键功能，还是直接悬浮在直播屏上。
+
+局域网建立直播网络的大致流程为
+
+```
+局域网建立（路由器架设）-->0810 信号的发送与接收-->0750设置场景样式-->OBS窗口信号捕获-->测试导播功能
+```
+
+在了解上一部分内容的基础上，请进入 [`0800` 局域网](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/08-%E5%B1%80%E5%9F%9F%E7%BD%91)。
+
+> 确认网络情况，相关机构：网络信息中心、公网域名审核单位。
+
 ## `0110` 设备接入
 
 根据《直播教程》（在本软件中的教程选项卡中查看），目前的设备接入方式大致如下图所示：
@@ -84,3 +104,9 @@
 如果出现了其他情况，请点击右侧➡的其他页面进一步了解。
 
 Copyright © 2019 - 2020 Art Center, All Rights Reserved under `GNU General Public License v3.0`.
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
