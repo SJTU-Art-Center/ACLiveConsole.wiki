@@ -103,7 +103,7 @@
 
 如果出现了其他情况，请点击右侧➡的其他页面进一步了解。
 
-Copyright © 2019 - 2020 Art Center, All Rights Reserved under `GNU General Public License v3.0`.
+Copyright © 2019 - 2020 Art Center under `GNU General Public License v3.0`.
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
