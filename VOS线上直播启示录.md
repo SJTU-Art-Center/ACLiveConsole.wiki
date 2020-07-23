@@ -1,6 +1,8 @@
+![](images/+200.png)
+
 `这个页面的图片可能有墙。`
 
-VOS已经结束多日，在此做一些技术总结，希望对以后的晚会有所启示。
+VOS已经结束多日，在此做一些关于线上直播的技术总结，希望对以后的晚会有所启示。
 
 ### 整体部署图
 
@@ -10,4 +12,4 @@ VOS已经结束多日，在此做一些技术总结，希望对以后的晚会�
 
 以**办公室路由器**为网络交换机，所有的电脑应当以有线或无线的形式与网络交换机相连。*当然办公室的路由器接口大部分已经达到最大拔插次数，需要及时更换，可用网口数量已经不多。* 需要与网络交换机直接相连的是**直播主机**，该机器应当作为多路推流终端与节目编排机器（使用 OBS）。同级的为一台**监控电脑**，用于接入及时腾讯云信号，让导播电脑得到播流源。
 
-下一级为各分管电脑。[**弹幕电脑**](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0700-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91)用于[弹幕叠化](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0765c-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91---%E6%88%91%E6%83%B3%E8%BE%93%E5%87%BA%E4%B8%80%E4%B8%AA%E5%90%AB%E6%9C%89%E7%BA%AF%E8%89%B2%E8%83%8C%E6%99%AF%E7%9A%84%E5%BC%B9%E5%B9%95)与[互动抽奖](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0767-%E5%BC%B9%E5%B9%95%E6%8A%BD%E5%A5%96)。
+下一级为各分管电脑。[**弹幕电脑**](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0700-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91) 用于 [弹幕叠化](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0765c-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91---%E6%88%91%E6%83%B3%E8%BE%93%E5%87%BA%E4%B8%80%E4%B8%AA%E5%90%AB%E6%9C%89%E7%BA%AF%E8%89%B2%E8%83%8C%E6%99%AF%E7%9A%84%E5%BC%B9%E5%B9%95) 与 [互动抽奖](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0767-%E5%BC%B9%E5%B9%95%E6%8A%BD%E5%A5%96)。
