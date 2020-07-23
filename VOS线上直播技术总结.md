@@ -1,10 +1,38 @@
 ![](images/+200.png)
 
-`这个页面的图片可能有墙。`
+[网页版](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/VOS%E7%BA%BF%E4%B8%8A%E7%9B%B4%E6%92%AD%E6%8A%80%E6%9C%AF%E6%80%BB%E7%BB%93)`的图片可能有墙。`
 
-VOS已经结束多日，在此做一些关于线上直播的技术总结，希望对以后的晚会有所启示。
+VOS 已经结束多日，在此做一些关于线上直播的技术总结，希望对以后的晚会有所启示。
 
-### 整体部署图
+## `+200` 相关资料
+
+关于 **线下晚会直播电脑** 的相关职能，请自行下载 AC Live Console 查看《直播教程5.0》（刘千禧等）。
+
+**小场直播岗位培训** 录像：
+
+@视频组/部门培训资料/小场直播岗位培训\
+链接：https://pan.baidu.com/s/1FbzBkqgI_Qpr_9IdpwRQ8w 
+提取码：2333
+
+```
+空降指挥部：
+0min-35min 分场地外滩
+35min-57min 弹幕电脑
+57min-67min 主屏词云
+67min-78min 音频电脑与字幕机
+78min-88min 导播电脑
+88min-100min 设置相关
+100min-110min 配置与腾讯云
+110min-115min 音控台
+115min-133min 瞎bb环节
+```
+
+**AC Live Console** 下载地址：
+
+@视频组/暂时存放点/直播相关/AC Live Console \
+https://github.com/SJTU-Art-Center/ACLiveConsole/releases 
+
+## `+210` 整体部署图
 
 ![](images/+210.jpg)
 
