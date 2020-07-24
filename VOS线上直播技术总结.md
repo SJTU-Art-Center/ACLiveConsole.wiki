@@ -13,7 +13,7 @@ VOS 已经结束多日，在此做一些关于线上直播的技术总结，希�
 @视频组/部门培训资料/小场直播岗位培训\
 链接：https://pan.baidu.com/s/1FbzBkqgI_Qpr_9IdpwRQ8w 
 提取码：2333
-
+里面有比较具体的说明。
 ```
 空降指挥部：
 0min-35min 分场地外滩
@@ -46,10 +46,10 @@ https://github.com/SJTU-Art-Center/ACLiveConsole/releases
 
 **直播设备部署图**展示了目前 AC Live Console 的最大连接项，本原型尽可能还原了线下晚会的电脑工作职能。
 
-以**办公室路由器**为网络交换机，所有的电脑应当以有线或无线的形式与网络交换机相连。
+以**办公室路由器**为网络交换机，所有的电脑应当以有线或无线的形式在同一 [局域网](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/08-%E5%B1%80%E5%9F%9F%E7%BD%91) 内与网络交换机相连。
 
 *Suggestion 1 办公室的路由器接口大部分已经达到最大拔插次数，需要及时更换，可用网口数量已经不多。连接用的网线需要超过 3m，需要对网线插口水晶头的完整度进行检修。* 
 
-需要与网络交换机直接相连的是**直播主机**，该机器应当作为 [多路推流终端](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/02-%E9%85%8D%E7%BD%AE) 与 节目编排机器（使用 OBS）。同级的为一台**监控电脑**，用于接入及时腾讯云信号，让导播电脑得到播流源。
+需要与网络交换机直接相连的是**直播主机**，该机器应当作为 [多路推流终端](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/02-%E9%85%8D%E7%BD%AE) 与 节目编排机器（使用 OBS）。同级的为一台**监控电脑**，用于 [接入腾讯云信号](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/%E7%BB%99%E5%88%86%E5%9C%BA%E5%9C%B0%E8%B4%9F%E8%B4%A3%E4%BA%BA%E7%9C%8B%E7%9A%84%E5%86%85%E9%83%A8%E6%8E%A8%E6%B5%81%E6%8C%87%E5%8D%97#3-vlc--%E6%8C%82%E6%9C%BA%E4%B8%8E%E6%92%AD%E6%B5%81)，让导播电脑得到播流源。
 
-下一级为各分管电脑。[**弹幕电脑**](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0700-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91) 用于 [弹幕叠化](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0765c-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91---%E6%88%91%E6%83%B3%E8%BE%93%E5%87%BA%E4%B8%80%E4%B8%AA%E5%90%AB%E6%9C%89%E7%BA%AF%E8%89%B2%E8%83%8C%E6%99%AF%E7%9A%84%E5%BC%B9%E5%B9%95) 与 [互动抽奖](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0767-%E5%BC%B9%E5%B9%95%E6%8A%BD%E5%A5%96)。
+下一级为各分管电脑。[**弹幕电脑**](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0700-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91) 用于 [弹幕叠化](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0765c-%E5%BC%B9%E5%B9%95%E7%94%B5%E8%84%91---%E6%88%91%E6%83%B3%E8%BE%93%E5%87%BA%E4%B8%80%E4%B8%AA%E5%90%AB%E6%9C%89%E7%BA%AF%E8%89%B2%E8%83%8C%E6%99%AF%E7%9A%84%E5%BC%B9%E5%B9%95) 与 [互动抽奖](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0767-%E5%BC%B9%E5%B9%95%E6%8A%BD%E5%A5%96)。**导播电脑**用于切换各机位与各叠化电脑的信号，并进行 [同屏节目制作](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0655-%E5%90%8C%E5%B1%8F%E8%BF%9E%E7%BA%BF)。叠化电脑用于叠化 [主屏词云](https://github.com/SJTU-Art-Center/ACLiveConsole/wiki/06-07-%E7%9B%91%E8%A7%86%E5%99%A8-%E5%BC%B9%E5%B9%95#0768-%E5%BC%B9%E5%B9%95%E8%AF%8D%E4%BA%91) 与音频电脑、字幕机。
