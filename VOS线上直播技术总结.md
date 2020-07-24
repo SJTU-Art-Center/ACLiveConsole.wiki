@@ -40,6 +40,11 @@ https://github.com/SJTU-Art-Center/ACLiveConsole/releases
 
 @视频组/录像/外滩部分
 
+`+206` 源代码打包：
+
+链接：https://pan.baidu.com/s/1RaVDcm06v30JOexf4E6S1Q 
+提取码：ACNB
+
 ## `+210` 整体部署图
 
 ![](images/+210.jpg)
