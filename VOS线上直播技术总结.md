@@ -205,7 +205,7 @@ https://github.com/SJTU-Art-Center/ACLiveConsole/releases
 
 ![](images/+261.png)
 
-疫情形势下，直播是大势所趋，连罗永浩都开始搞[直播带货](https://www.bilibili.com/video/BV1R5411W7zd)，说道直播形式还是处于初级阶段，这还是一片比较广阔的海洋！(哦，[行业颠覆者](https://www.bilibili.com/video/BV16K411L7tR)，当我没说)
+疫情形势下，直播是大势所趋，连罗永浩都开始搞[直播带货](https://www.bilibili.com/video/BV1R5411W7zd)，说道直播形式还是处于初级阶段，这还是一片比较广阔的海洋(哦，[行业颠覆者](https://www.bilibili.com/video/BV16K411L7tR)，当我没说)；华为云也有一场[关于音视频的介绍会](http://suo.im/5SdITT)，可以了解相关的技术前沿。
 
 AC 晚会直播人气值终于实现了数量级上的突破，10万大关已不是梦，这意味着现场的观众数量与网络直播观看量已经不是一个数量级上的东西，用1万行代码换的值！没有用超过100元换来的换的值！比隔壁[雷课堂](https://www.zhihu.com/question/389457315/answer/1169611271)做的还NB换的值！
 
