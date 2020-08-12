@@ -175,7 +175,7 @@ https://github.com/SJTU-Art-Center/ACLiveConsole/releases
 
 ![](images/+212.jpg)
 
-分场地定机采用单反信号，为了获得更大的色彩宽容度。
+分场地定机采用单反（或者微单）信号，为了获得更大的色彩宽容度。
 
 ![](images/+213.jpg)
 
